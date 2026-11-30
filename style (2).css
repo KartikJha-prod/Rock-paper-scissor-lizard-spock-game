@@ -1,0 +1,310 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap");
+
+
+/* ===== Page ===== */
+html {
+  background: radial-gradient(circle at top, hsl(214, 47%, 23%), hsl(237, 49%, 15%)) no-repeat fixed;
+  background-size: cover;
+}
+
+body {
+  position: relative;
+  margin: 0;
+  height: 100vh;
+  min-height: 768px;
+  font-family: "Barlow Semi Condensed", "Roboto Condensed", "Arial Narrow", "Liberation Sans Narrow", sans-serif;
+}
+
+
+/* ===== Header ===== */
+.label {
+  position: absolute;
+  top: 46px;
+  left: calc(50% - 351px);
+  box-sizing: border-box;
+  width: 702px;
+  height: 153px;
+  border: 3px solid hsl(217, 16%, 45%);
+  border-radius: 16px;
+}
+
+.title {
+  position: absolute;
+  top: 21px;
+  left: 28px;
+}
+
+
+/* ===== Score box ===== */
+.score {
+  position: absolute;
+  top: 17px;
+  right: 22px;
+  width: 150px;
+  height: 114px;
+  border-radius: 8px;
+  background: linear-gradient(#ffffff, #f3f3f3);
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.score br {
+  display: none;
+}
+
+.score h3 {
+  margin: 16px 0 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: 2.5px;
+  text-indent: 2.5px;
+  text-transform: uppercase;
+  color: hsl(229, 64%, 46%);
+}
+
+.score-2 p {
+  margin: 3px 0 0;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 64px;
+  color: hsl(229, 25%, 31%);
+}
+
+
+/* ===== Pentagon ===== */
+.pentagon {
+  position: absolute;
+  top: calc(50% - 63px);
+  left: calc(50% - 164.5px);
+  width: 329px;
+  height: 313px;
+}
+
+
+/* ===== Choice buttons ===== */
+.choice-btn {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 145px;
+  height: 145px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+}
+
+.choice-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 111px;
+  height: 111px;
+  border-radius: 50%;
+  background: linear-gradient(#dadada, #f4f4f4);
+  box-shadow: inset 0 6px 0 #bec2d6;
+}
+
+.lizard {
+  top: calc(50% + 177px);
+  left: calc(50% - 171px);
+  background: linear-gradient(hsl(261, 72%, 63%), hsl(261, 73%, 60%));
+  box-shadow: inset 0 -3px 0 hsl(261, 55%, 45%), 0 3px 0 hsl(261, 55%, 45%);
+}
+
+.svg {
+  transform: translate(0, 1px);
+}
+
+.spock {
+  top: calc(50% - 9px);
+  left: calc(50% - 236px);
+  background: linear-gradient(hsl(189, 58%, 57%), hsl(189, 59%, 50%));
+  box-shadow: inset 0 -3px 0 hsl(194, 60%, 42%), 0 3px 0 hsl(194, 60%, 42%);
+}
+
+.svg-1 {
+  transform: translate(2px, 1px);
+}
+
+.scissor {
+  top: calc(50% - 138px);
+  left: calc(50% - 72px);
+  background: linear-gradient(hsl(40, 84%, 53%), hsl(39, 89%, 49%));
+  box-shadow: inset 0 -3px 0 hsl(28, 76%, 44%), 0 3px 0 hsl(28, 76%, 44%);
+}
+
+.svg-2 {
+  transform: translate(-3px, 2px);
+}
+
+.paper {
+  top: calc(50% - 9px);
+  left: calc(50% + 91px);
+  background: linear-gradient(hsl(230, 89%, 65%), hsl(230, 89%, 62%));
+  box-shadow: inset 0 -3px 0 hsl(230, 64%, 46%), 0 3px 0 hsl(230, 64%, 46%);
+}
+
+.svg-3 {
+  transform: translate(0, 2px);
+}
+
+.rock {
+  top: calc(50% + 177px);
+  left: calc(50% + 26px);
+  background: linear-gradient(hsl(349, 71%, 56%), hsl(349, 71%, 52%));
+  box-shadow: inset 0 -3px 0 hsl(347, 75%, 35%), 0 3px 0 hsl(347, 75%, 35%);
+}
+
+.svg-4 {
+  transform: translate(0, 2px);
+}
+
+
+/* ===== Rules button ===== */
+.rules {
+  position: absolute;
+  right: 32px;
+  bottom: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  width: 129px;
+  height: 41px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  background: transparent;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-indent: 2.5px;
+  text-transform: uppercase;
+}
+
+.rules > * {
+  margin: 0;
+  font: inherit;
+}
+
+
+/* ===== Rules popup ===== */
+.hidden-box h2 {
+  position: relative;
+  top: 1em;
+  left: 1em;
+  font-family: inherit;
+  font-size: 40px;
+  font-weight: 400;
+  color: #0D1670;
+}
+
+.hidden-box {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  width: 40%;
+  background-color: #fff;
+  border-radius: 5%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.hidden-box svg {
+  margin: 20px;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+}
+
+.heading button {
+  font-size: 2em;
+  border: none;
+  background-color: transparent;
+  margin-right: 1.5em;
+  margin-top: 2.2em;
+  height: 20%;
+}
+
+
+/* ===== Dark overlay behind popup ===== */
+#overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 999;
+}
+
+/* ===== Both picks: stacked and hidden ===== */
+#tokens-slot > div,
+#house-tokens-slot > div { position: absolute; inset: 0; visibility: hidden; }
+
+#tokens-slot > div.show,
+#house-tokens-slot > div.show { visibility: visible; }
+
+/* ===== Slot positions ===== */
+#tokens-slot,
+#house-tokens-slot { position: absolute; top: calc(50% + 55px); width: 145px; height: 145px; }
+
+#tokens-slot { left: calc(50% - 407px); }
+#house-tokens-slot { left: calc(50% + 239px); }
+
+#tokens-slot .choice-btn,
+#house-tokens-slot .choice-btn { top: 0; left: 0; scale: 2.02; }
+
+/* ===== Headings ===== */
+#tokens-slot:has(.show)::before,
+#house-tokens-slot:has(.show)::before {
+  position: absolute; top: -165px; left: 50%; translate: -50%;
+  white-space: nowrap; color: #fff; text-transform: uppercase;
+  font-size: 24px; font-weight: 700; line-height: 26px; letter-spacing: 3px;
+}
+#tokens-slot:has(.show)::before { content: "You picked"; }
+#house-tokens-slot:has(.show)::before { content: "The house picked"; }
+
+/* ===== Result text ===== */
+#result {
+  position: absolute; top: calc(50% + 49px); left: calc(50% - 150px);
+  width: 300px; margin: 0; text-align: center;
+  color: #fff; font-size: 56px; line-height: 67px;
+}
+
+/* ===== Play again button ===== */
+#play-again {
+  position: absolute; top: calc(50% + 129px); left: calc(50% - 110px);
+  width: 220px; height: 48px; border: 0; border-radius: 8px;
+  background: #fff; color: hsl(229, 25%, 31%); cursor: pointer;
+  font-family: inherit; font-size: 16px; font-weight: 600;
+  letter-spacing: 2.5px; text-transform: uppercase;
+}
+
+/* ===== Winner circles ===== */
+#tokens-slot.winner::after,
+#house-tokens-slot.winner::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: 424px;
+  height: 424px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.03);
+  box-shadow: 0 0 0 69px rgba(255, 255, 255, 0.025),
+              0 0 0 150px rgba(255, 255, 255, 0.02);
+  pointer-events: none;
+}
